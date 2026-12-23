@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | SPIE IIIT Vadodara</title>
+    <link rel="stylesheet" href="style.css">
+<style>
+#team{background:radial-gradient(ellipse at center,#fff 0%,#eef4fa 100%);text-align:center;overflow:hidden}
+#team h2:after{margin:12px auto 0}
+.hex-board{--s:min(140px,17vw);display:flex;flex-direction:column;align-items:center;perspective:1000px;padding:32px 0 48px}
+.hex-row{display:flex;justify-content:center;gap:calc(var(--s)*.07);margin-top:calc(var(--s)*-.20)}
+.hex-row:first-child{margin-top:0}
+.hex-slot{width:var(--s);height:calc(var(--s)*1.1547);position:relative;filter:drop-shadow(0 8px 5px #12345b35);transition:transform .35s,filter .35s;transform:translateZ(0)}
+.hex-slot:before,.hex-face,.hex-face:after{position:absolute;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.hex-slot:before{content:"";inset:0;background:linear-gradient(145deg,#f5fbff,#4478a0 40%,#12304d 75%,#a92c42)}
+.hex-face{inset:4px 4px 9px;background:linear-gradient(145deg,#f9fcff,#c9dbea 52%,#8aaac4);overflow:hidden}
+.hex-face:after{content:"";inset:0;background:linear-gradient(120deg,transparent 35%,#ffffffb0 50%,transparent 65%);transform:translateX(-110%);animation:hexshine 7s infinite}
+.hex-slot:nth-child(2n) .hex-face:after{animation-delay:2s}
+.hex-slot:nth-child(3n) .hex-face:after{animation-delay:4s}
+.hex-slot:hover{transform:translateZ(45px) rotateX(-9deg) rotateY(12deg) scale(1.06);z-index:2;filter:drop-shadow(0 15px 10px #12345b55)}
+@keyframes hexshine{0%,65%{transform:translateX(-110%)}90%,100%{transform:translateX(110%)}}
+@media(prefers-reduced-motion:reduce){.hex-face:after{animation:none}.hex-slot{transition:none}}
+</style>
+<style>nav{background:white;border-top:1px solid #e5edf5}nav a{color:#173957}nav a:hover,nav a[aria-current]{background:#e9f1f8;color:#a92336}.overview{display:grid;grid-template-columns:1.1fr 1.5fr;gap:24px}.purpose{background:#092b50;color:white;padding:32px;border-radius:12px}.purpose h2,.purpose a{color:white!important}.activity-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.activity{display:block;background:white;border:1px solid #dce6ef;border-radius:12px;padding:24px;box-shadow:0 6px 20px #1234560d;transition:transform .25s}.activity:hover{transform:translateY(-5px)}.activity p{color:#536579;font-weight:400}.activity strong{display:block;color:#092b50;margin:10px 0}.activity span{color:#b42335}.page-intro{background:#edf3f9}.stat{text-align:center}.stat strong{font-size:48px;color:#092b50}.stat h2:after{margin:12px auto}.hero-content{max-width:60%}@media(max-width:768px){.overview{grid-template-columns:1fr}.hero-content{max-width:100%}.activity-grid{gap:8px}.activity{padding:14px}}</style></head>
+<body>
+
+<header>
+    <div class="brand">
+        <h1>SPIE Student Chapter</h1>
+        <p>Indian Institute of Information Technology Vadodara</p>
+    </div>
+
+    <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="team.html">Team</a><a href="events.html" aria-current="page">Events</a><a href="research.html">Research</a><a href="gallery.html">Gallery</a><a href="resources.html">Resources</a><a href="membership.html">Join SPIE</a><a href="contact.html">Contact</a></nav>
+</header>
+
+<main><section class="page-intro"><h2>Events & Activities</h2><p>Workshops, conferences, seminars and outreach.</p></section><section><h2>Upcoming Events</h2><p>Announcements will appear here.</p></section><section><h2>Past Events</h2><p>Event reports will be added here.</p></section></main>
+
+<footer>
+    <p>© 2026 SPIE Student Chapter, IIIT Vadodara.</p>
+    <p>All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
