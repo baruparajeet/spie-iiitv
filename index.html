@@ -6,6 +6,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SPIE Student Chapter | IIIT Vadodara</title>
     <link rel="stylesheet" href="style.css">
+<style>
+#team{background:radial-gradient(ellipse at center,#fff 0%,#eef4fa 100%);text-align:center;overflow:hidden}
+#team h2:after{margin:12px auto 0}
+.hex-board{--s:min(140px,17vw);display:flex;flex-direction:column;align-items:center;perspective:1000px;padding:32px 0 48px}
+.hex-row{display:flex;justify-content:center;gap:calc(var(--s)*.07);margin-top:calc(var(--s)*-.20)}
+.hex-row:first-child{margin-top:0}
+.hex-slot{width:var(--s);height:calc(var(--s)*1.1547);position:relative;filter:drop-shadow(0 8px 5px #12345b35);transition:transform .35s,filter .35s;transform:translateZ(0)}
+.hex-slot:before,.hex-face,.hex-face:after{position:absolute;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.hex-slot:before{content:"";inset:0;background:linear-gradient(145deg,#f5fbff,#4478a0 40%,#12304d 75%,#a92c42)}
+.hex-face{inset:4px 4px 9px;background:linear-gradient(145deg,#f9fcff,#c9dbea 52%,#8aaac4);overflow:hidden}
+.hex-face:after{content:"";inset:0;background:linear-gradient(120deg,transparent 35%,#ffffffb0 50%,transparent 65%);transform:translateX(-110%);animation:hexshine 7s infinite}
+.hex-slot:nth-child(2n) .hex-face:after{animation-delay:2s}
+.hex-slot:nth-child(3n) .hex-face:after{animation-delay:4s}
+.hex-slot:hover{transform:translateZ(45px) rotateX(-9deg) rotateY(12deg) scale(1.06);z-index:2;filter:drop-shadow(0 15px 10px #12345b55)}
+@keyframes hexshine{0%,65%{transform:translateX(-110%)}90%,100%{transform:translateX(110%)}}
+@media(prefers-reduced-motion:reduce){.hex-face:after{animation:none}.hex-slot{transition:none}}
+</style>
 </head>
 <body>
 
@@ -47,10 +64,7 @@
         in optics and photonics.</p>
     </section>
 
-    <section id="team">
-        <h2>Our Team</h2>
-        <p>Meet our faculty advisor and student chapter members.</p>
-    </section>
+    <section id="team"><h2>Meet Our Chapter</h2><div class="hex-board" aria-hidden="true"><div class="hex-row"><div class="hex-slot"><div class="hex-face"></div></div><div class="hex-slot"><div class="hex-face"></div></div><div class="hex-slot"><div class="hex-face"></div></div><div class="hex-slot"><div class="hex-face"></div></div></div><div class="hex-row"><div class="hex-slot"><div class="hex-face"></div></div><div class="hex-slot"><div class="hex-face"></div></div><div class="hex-slot"><div class="hex-face"></div></div><div class="hex-slot"><div class="hex-face"></div></div><div class="hex-slot"><div class="hex-face"></div></div></div><div class="hex-row"><div class="hex-slot"><div class="hex-face"></div></div><div class="hex-slot"><div class="hex-face"></div></div><div class="hex-slot"><div class="hex-face"></div></div><div class="hex-slot"><div class="hex-face"></div></div></div></div></section>
 
     <section id="events">
         <h2>Events & Activities</h2>
