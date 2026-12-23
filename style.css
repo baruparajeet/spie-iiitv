@@ -224,3 +224,10 @@ footer {
         font-size: 26px;
     }
 }
+
+/* Original chapter emblem and compact responsive branding */
+.chapter-identity {display:flex;align-items:center;gap:18px;text-decoration:none;width:fit-content;max-width:100%;}
+.chapter-emblem {display:block;width:72px;height:72px;object-fit:contain;flex:0 0 72px;}
+.brand-copy {min-width:0;}
+.chapter-identity:focus-visible {outline:2px solid var(--accent);outline-offset:5px;}
+@media(max-width:768px){.chapter-identity{gap:12px}.chapter-emblem{width:58px;height:58px;flex-basis:58px}.brand h1{font-size:clamp(18px,4.5vw,24px)}.brand p{line-height:1.4}}
