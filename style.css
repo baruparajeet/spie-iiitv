@@ -225,7 +225,7 @@ footer {
     }
 }
 
-/* Original chapter emblem and compact responsive branding */
+/* IIIT Vadodara logo and compact responsive branding */
 .chapter-identity {display:flex;align-items:center;gap:18px;text-decoration:none;width:fit-content;max-width:100%;}
 .chapter-emblem {display:block;width:72px;height:72px;object-fit:contain;flex:0 0 72px;}
 .brand-copy {min-width:0;}
