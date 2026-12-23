@@ -2,7 +2,7 @@
 document.addEventListener("DOMContentLoaded", () => {
 
     const sections = document.querySelectorAll("main section");
-    const navLinks = document.querySelectorAll("nav a");
+    const navLinks = document.querySelectorAll("nav a[href^='#']");
 
     const reducedMotion = window.matchMedia(
         "(prefers-reduced-motion: reduce)"
