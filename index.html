@@ -23,15 +23,16 @@
 <main id="main" tabindex="-1">
 <div id="home" class="page home-page">
 <section class="hero" aria-label="Welcome to the SPIE Student Chapter">
-<div class="hero-visual" role="img" aria-label="Illustrative photograph of researchers working in an optics laboratory"></div><div class="hero-overlay"></div>
+<div class="hero-visual" aria-hidden="true"></div><div class="hero-overlay" aria-hidden="true"></div><div class="hero-sphere" aria-hidden="true"><canvas id="photon-sphere"></canvas></div>
 <div class="light-line"></div><div class="shell hero-content">
 <div class="hero-kicker"><span></span> OPTICS · PHOTONICS · DISCOVERY</div>
 <h1>Ideas illuminated.<br><em>Possibilities amplified.</em></h1>
 <p class="chapter-name">SPIE Student Chapter<br><span>Indian Institute of Information Technology Vadodara</span></p>
+<p class="hero-milestone"><span aria-hidden="true"></span> First SPIE Student Chapter in Gujarat, India</p>
 <p class="hero-desc">A community for curious minds to explore the science of light, connect through research and build the technologies of tomorrow.</p>
 <div class="hero-actions"><a href="about.html" class="primary">Explore the Chapter</a><a href="events.html" class="secondary">Discover Events</a></div>
 </div>
-<div class="hero-bottom shell"><span>OPTICAL SCIENCE & ENGINEERING</span><span class="hero-caption">Illustrative research imagery</span></div>
+<div class="hero-bottom shell"><span>OPTICAL SCIENCE & ENGINEERING</span><span class="hero-caption">LIGHT &amp; PHOTONICS</span></div>
 </section>
 <section class="news-strip"><div class="shell news-inner"><span class="news-label"><span class="dot"></span> CHAPTER NEWS</span><span>A new milestone for Gujarat: our newly approved SPIE Student Chapter.</span><a href="events.html">Announcements</a></div></section>
 <section class="intro shell">
@@ -60,4 +61,5 @@ toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');tog
 nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){closeMenu();toggle.focus();}});
 </script>
+<script src="home-sphere.js" defer></script>
 </body></html>
