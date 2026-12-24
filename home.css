@@ -21,3 +21,10 @@ nav .mobile-join{display:none}@media(max-width:640px){nav .mobile-join{display:b
 @media(min-width:1001px) and (max-width:1250px){.hero h1{font-size:clamp(45px,5vw,66px)}.hero-sphere{right:0;width:43%}}
 @media(max-width:1000px){.hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding-bottom:64px}.hero-content{padding:55px 0 8px;order:1}.hero-sphere{position:relative;inset:auto;width:min(80%,490px);height:clamp(260px,43vw,405px);margin:0 auto;order:2}.hero-visual{background:radial-gradient(ellipse at 50% 75%,#133b61 0%,#102945 32%,#09172b 80%)}.hero-overlay{background:linear-gradient(180deg,#071326,transparent 85%)}.hero-bottom{bottom:17px}}
 @media(max-width:480px){.hero h1{font-size:clamp(33px,9vw,45px)}.hero-content{padding-top:38px}.hero-sphere{width:94%;height:280px}.hero-milestone{font-size:13px}.hero-caption{display:none}}
+
+/* Hero identity hierarchy */
+.hero .chapter-name{font-size:clamp(25px,2.5vw,34px);font-weight:700;line-height:1.2;margin:0 0 26px;max-width:760px}
+.hero .chapter-name span{font-size:clamp(17px,1.55vw,22px);line-height:1.4;margin-top:8px;color:#d7dfeb;font-weight:450}
+.hero .hero-milestone{display:block;background:none;border:0;border-radius:0;padding:0;margin:22px 0 0;color:#b2c9e4;font-size:clamp(15px,1.25vw,18px);font-weight:500;line-height:1.5;letter-spacing:.01em}
+.hero .hero-desc{margin-top:18px}
+@media(max-width:640px){.hero .chapter-name{margin-bottom:22px}.hero .chapter-name span{font-size:17px}.hero .hero-milestone{margin-top:18px;font-size:15px}}
